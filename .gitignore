@@ -1,0 +1,9 @@
+# Compilation locale et IDE
+*.class
+out/
+build/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
